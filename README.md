@@ -1,4 +1,3 @@
-
 # Hi there 👋 I'm Naaol Raffisaa
 
 Software Engineer | Full-Stack | AI Engineer
@@ -13,24 +12,32 @@ Software Engineer | Full-Stack | AI Engineer
 ![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
 ![PHP](https://img.shields.io/badge/PHP-black?style=for-the-badge&logo=php)
 ![Kotlin](https://img.shields.io/badge/Kotlin-black?style=for-the-badge&logo=kotlin)
+![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript)
 
 **Frontend Development**
 
-![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
 ![HTML5](https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5)
 ![CSS3](https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3)
+![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-black?style=for-the-badge&logo=tailwindcss)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs)
+![Vite](https://img.shields.io/badge/Vite-black?style=for-the-badge&logo=vite)
 
 **Backend & Databases**
 
 ![Node.js](https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=nodedotjs)
-![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=mysql)
+![Express.js](https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express)
+![FastAPI](https://img.shields.io/badge/FastAPI-black?style=for-the-badge&logo=fastapi)
+![PHP](https://img.shields.io/badge/PHP-black?style=for-the-badge&logo=php)
 ![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=mysql)
+![SQLite](https://img.shields.io/badge/SQLite-black?style=for-the-badge&logo=sqlite)
 
 **AI & Machine Learning**
 
 ![NumPy](https://img.shields.io/badge/NumPy-black?style=for-the-badge&logo=numpy)
 ![Pandas](https://img.shields.io/badge/Pandas-black?style=for-the-badge&logo=pandas)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-black?style=for-the-badge&logo=scikitlearn)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-black?style=for-the-badge&logo=scikitlearn)
 ![NLTK](https://img.shields.io/badge/NLTK-black?style=for-the-badge)
 ![PyTorch](https://img.shields.io/badge/PyTorch-black?style=for-the-badge&logo=pytorch)
 
@@ -58,5 +65,5 @@ Software Engineer | Full-Stack | AI Engineer
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=total64&style=flat-square&color=0e1117" />
+  <img src="https://komarev.com/ghpvc/?username=total64&style=flat-square&color=black" />
 </p>
