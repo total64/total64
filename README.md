@@ -54,9 +54,9 @@ Software Engineer | Full-Stack | AI Engineer
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=total64&theme=github-dark-blue&hide_border=true" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=total64&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+</p> -->
 
 ---
 
