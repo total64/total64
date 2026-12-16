@@ -58,5 +58,5 @@ Software Engineer | Full-Stack | AI Engineer
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=total64&style=flat-square&color=black" />
+  <img src="https://komarev.com/ghpvc/?username=total64&style=flat-square&color=0e1117" />
 </p>
